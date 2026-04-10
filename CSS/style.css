@@ -1,0 +1,79 @@
+/* 基本設定 */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  width: 100px;
+  height: 100vh;
+  background: #2c2c2c;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.logo {
+  width: 50px;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 20px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.avatar {
+  width: 50px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+/* Content */
+.content {
+  margin-left: 100px;
+  padding: 30px;
+}
+/* Container */
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+/* Card */
+.card {
+  width: 200px;
+  background: white;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* 圖片 */
+.card img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+<img src="images/shanghai.png">
+<img src="images/paris.png">
+<img src="images/rio.png">
